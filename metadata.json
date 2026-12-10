@@ -1,0 +1,6 @@
+{
+  "name": "Mắt Thần Security",
+  "description": "Công cụ OSINT và bảo mật kỹ thuật số tối ưu cho Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
